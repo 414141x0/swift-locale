@@ -1,0 +1,1945 @@
+af	buddhist	GyMd	M-d-y G
+af	buddhist	yy	yy G
+af	chinese	hmszzz	h:mm:ss a zzz
+af	chinese	jjm	HH:mm
+af	chinese	yMMMMd	r(U) MMMM d
+af	dangi	Bhh	hh B
+af	ethiopic	v	v
+af	gregorian	Bh	h B
+af	gregorian	hmss	h:mm:ss a
+af	islamic	yMMMMd	d MMMM y G
+af	japanese	yMdEEEE	EEEE d/M/y G
+af	persian	jm	HH:mm
+ak	buddhist	GyMd	G y-MM-dd
+ak	chinese	jjm	h:mm a
+ak	chinese	yMMMMd	r(U) MMMM d
+ak	coptic	yMd	y/M/d
+ak	dangi	jjm	h:mm a
+ak	gregorian	Bh	h B
+ak	gregorian	v	v
+ak	islamic	GG	GG
+ak	islamic	yQ	QQQ y
+ak	japanese	JJJJJJm	hh:mm
+ak	persian	dd	dd
+ak	roc	EEEEv	cccc v
+am	buddhist	GGGyMd	M/d/y GGG
+am	buddhist	GyMd	M/d/y GGGGG
+am	chinese	jjm	h:mm a
+am	chinese	yMMMMd	r(U) MMMM d
+am	coptic	v	v
+am	ethiopic	Jm	hh:mm
+am	gregorian	Bh	B h
+am	gregorian	H	H
+am	indian	QQQ	QQQ
+am	islamic-civil	GGGG	GGGG
+am	japanese	s	s
+am	roc	hmm	h:mm a
+ar	buddhist	BBBBBhm	h:mm BBBBB
+ar	buddhist	E	ccc
+ar	buddhist	GGG	GGG
+ar	buddhist	GyMd	d‏/M‏/y G
+ar	buddhist	HH	HH
+ar	buddhist	JJJJJ	hh
+ar	buddhist	M	L
+ar	buddhist	QQQQQ	QQQQQ
+ar	buddhist	hm	h:mm a
+ar	buddhist	hmszzzzz	h:mm:ss a zzzzz
+ar	buddhist	jjjjjm	h:mm aaaaa
+ar	buddhist	v	v
+ar	buddhist	yMMMMEEEEdvvvv	EEEE، d MMMM y G vvvv
+ar	buddhist	yMdEEEEEE	EEEEEE، d‏/M‏/y G
+ar	buddhist	yyyy	y G
+ar	chinese	BBBB	BBBB
+ar	chinese	G	G
+ar	chinese	GGyMd	r MMM d
+ar	chinese	JJJ	hh
+ar	chinese	JJm	hh:mm
+ar	chinese	QQQ	QQQ
+ar	chinese	hh	hh a
+ar	chinese	hmszzz	h:mm:ss a zzz
+ar	chinese	jjjjjj	h aaaaa
+ar	chinese	jjm	h:mm a
+ar	chinese	s	s
+ar	chinese	yMMM	r MMM
+ar	chinese	yMMMMd	r(U) MMMM d
+ar	chinese	yMdEEEE	r-MM-dd, EEEE
+ar	chinese	yy	rr(U)
+ar	chinese	zzzzz	zzzzz
+ar	coptic	Bh	h B
+ar	coptic	hmss	h:mm:ss a
+ar	dangi	zzzzz	zzzzz
+ar	ethiopic	GyMd	d‏/M‏/y G
+ar	gregorian	Bh	h B
+ar	gregorian	EEEEv	cccc v
+ar	gregorian	GGGGyMd	dd-MM-y GGGG
+ar	gregorian	J	hh
+ar	gregorian	JJJJm	hh:mm
+ar	gregorian	Q	Q
+ar	gregorian	dd	dd
+ar	gregorian	hmsz	h:mm:ss a z
+ar	gregorian	jjjj	h aaaa
+ar	gregorian	m	m
+ar	gregorian	yMEdz	E، d‏/M‏/y z
+ar	gregorian	yMMMdv	d MMM y v
+ar	gregorian	yQQQ	QQQ y
+ar	gregorian	zzz	zzz
+ar	hebrew	jjm	h:mm a
+ar	hebrew	yMMMMd	d MMMM y G
+ar	indian	Bh	h B
+ar	islamic	y	y G
+ar	islamic-civil	GyMd	d‏/M‏/y G
+ar	japanese	Bhh	hh B
+ar	japanese	EEEEE	ccccc
+ar	japanese	GGGGG	GGGGG
+ar	japanese	Hm	HH:mm
+ar	japanese	JJJJJJm	hh:mm
+ar	japanese	MMM	LLL
+ar	japanese	hms	h:mm:ss a
+ar	japanese	jj	h a
+ar	japanese	jjjm	h:mm aaaa
+ar	japanese	y	y G
+ar	japanese	yMMMMdhmsvvvv	d MMMM y G، h:mm:ss a vvvv
+ar	japanese	yMv	M‏/y G v
+ar	japanese	z	z
+ar	persian	GyMd	d‏/M‏/y G
+ar	persian	JJJm	hh:mm
+ar	roc	jjm	h:mm a
+ar	roc	yMMMMd	d MMMM y G
+as	buddhist	GyMd	G y-MM-dd
+as	chinese	jjm	h:mm a
+as	chinese	yMEdz	r-MM-dd, E z
+as	chinese	yMMMMd	r(U) MMMM d
+as	gregorian	Bh	B h
+as	gregorian	Bhh	B hh
+as	hebrew	Hm	HH:mm
+as	islamic	d	d
+as	islamic-civil	BBBBB	BBBBB
+as	japanese	hhm	hh:mm a
+as	persian	yMdEEEE	EEEE, dd-MM-y GGGGG
+az	buddhist	GyMd	GGGGG d M y
+az	buddhist	hmsz	h:mm:ss a z
+az	chinese	jjm	HH:mm
+az	chinese	yMMMMd	r(U) MMMM d
+az	chinese	yMdEEEE	r-MM-dd, EEEE
+az	coptic	yMMMMdv	G d MMMM y v
+az	gregorian	Bh	B h
+az	hebrew	z	z
+az	islamic-civil	Ez	ccc z
+az	persian	yMMMM	G MMMM y
+az_Latn	buddhist	GyMd	GGGGG d M y
+az_Latn	chinese	JJJJJJ	HH
+az_Latn	chinese	jjm	HH:mm
+az_Latn	chinese	yMMMMd	r(U) MMMM d
+az_Latn	ethiopic	JJJ	HH
+az_Latn	gregorian	Bh	B h
+az_Latn	gregorian	GGGGGyMd	GGGGG d M y
+az_Latn	indian	EEEEv	cccc v
+az_Latn	islamic	JJJm	HH:mm
+az_Latn	japanese	yMMM	G MMM y
+az_Latn	persian	yMMMM	G MMMM y
+be	buddhist	GyMd	dd.MM.y GGGGG
+be	buddhist	Hms	HH.mm.ss
+be	chinese	jjm	HH:mm
+be	chinese	yMMMMd	r(U) MMMM d
+be	chinese	yMMMdv	r MMM d v
+be	dangi	EEEE	cccc
+be	dangi	jj	HH
+be	ethiopic	h	h a
+be	gregorian	Bh	h B
+be	gregorian	JJm	HH:mm
+be	hebrew	GG	GG
+be	indian	BBBB	BBBB
+be	indian	jjjj	HH
+be	islamic	GGGGG	GGGGG
+be	islamic-civil	y	y G
+be	persian	GyMd	dd.MM.y GGGGG
+bg	buddhist	GyMd	dd.MM.y 'г'. GGGGG
+bg	buddhist	yMdEEEE	EEEE, d.MM.y 'г'. G
+bg	chinese	jjm	HH:mm
+bg	chinese	yMMMMd	r(U) MMMM d
+bg	coptic	BBBBBhm	h:mm 'ч'. BBBBB
+bg	dangi	yMMMdv	v, r MMM d
+bg	ethiopic	zzzzz	zzzzz
+bg	gregorian	Bh	h 'ч'. B
+bg	hebrew	hmszzzz	h:mm:ss 'ч'. a ч. zzzz
+bg	islamic	JJJJJm	HH:mm 'ч'.
+bg	japanese	JJ	HH 'ч'.
+bg	persian	EEEEE	ccccc
+bg	persian	yQQQQ	QQQQ y 'г'. G
+bn	buddhist	BBBBhm	h:mm BBBB
+bn	buddhist	GyMd	d/M/y GGGGG
+bn	chinese	jjm	h:mm a
+bn	chinese	yMMMM	r(U) MMMM
+bn	chinese	yMMMMd	r(U) MMMM d
+bn	dangi	s	s
+bn	gregorian	Bh	h B
+bn	gregorian	EEEEEE	cccccc
+bn	gregorian	yMdEEEEEE	EEEEEE, d/M/y
+bn	hebrew	jjjjjjm	h:mm aaaaa
+bn	indian	jjm	h:mm a
+bn	islamic-civil	GGGGyMd	d/M/y GGGG
+bn	japanese	yMdE	E, d/M/y G
+bn	roc	JJJJJJ	hh
+bs	buddhist	GGGGyMd	d. M. y. GGGG
+bs	buddhist	GyMd	d. M. y. GGGG
+bs	buddhist	yQ	G y QQQ
+bs	chinese	jjjjjj	HH
+bs	chinese	jjm	HH:mm
+bs	chinese	yMMMMd	r(U) MMMM d
+bs	coptic	Hm	HH:mm
+bs	dangi	zzz	zzz
+bs	gregorian	Bh	h B
+bs	indian	J	H
+bs	japanese	yQQQ	QQQ y. GGGGG
+bs	persian	jm	HH:mm
+bs_Latn	buddhist	GyMd	d. M. y. GGGG
+bs_Latn	buddhist	yMdd	dd.M.y. G
+bs_Latn	chinese	jjm	HH:mm
+bs_Latn	chinese	yMMMMd	r(U) MMMM d
+bs_Latn	coptic	GGGGG	GGGGG
+bs_Latn	ethiopic	JJJJJ	H
+bs_Latn	gregorian	Bh	h B
+bs_Latn	gregorian	GGGyMd	d. M. y. GGG
+bs_Latn	japanese	yMdEEEE	EEEE, d. M. y. GGGGG
+bs_Latn	roc	BBBBhm	h:mm BBBB
+ca	buddhist	GyMd	dd-MM-y GGGGG
+ca	buddhist	HHm	HH:mm
+ca	buddhist	yMMMMEEEEdvvvv	EEEE, d MMMM 'del' y G vvvv
+ca	chinese	jjm	HH:mm
+ca	chinese	yMMMMd	r(U) MMMM d
+ca	gregorian	Bh	h B
+ca	gregorian	Bhh	hh B
+ca	indian	yMMMMdhmsvvvv	d MMMM 'del' y G, h:mm:ss a vvvv
+ca	islamic	yMdEEEE	EEEE, d/M/y GGGGG
+ca	islamic-civil	j	H
+ca	japanese	jjjm	H:mm
+ca	persian	MM	LL
+chr	buddhist	GyMd	M/d/y G
+chr	buddhist	yMdEEEEEE	EEEEEE, M/d/y GGGGG
+chr	chinese	jjjj	h aaaa
+chr	chinese	jjm	h:mm a
+chr	chinese	yMMMMd	r(U) MMMM d
+chr	dangi	Bh	h B
+chr	ethiopic	zzzzz	zzzzz
+chr	gregorian	Bh	h B
+chr	hebrew	Hms	H:mm:ss
+chr	indian	hmszz	h:mm:ss a zz
+chr	islamic	yMMMMEEEEd	EEEE, MMMM d, y G
+chr	japanese	QQ	QQ
+chr	japanese	yy	yy G
+chr	roc	Hm	H:mm
+cs	buddhist	GyMd	d. M. y GGGGG
+cs	chinese	JJJm	HH:mm
+cs	chinese	jjm	HH:mm
+cs	chinese	yMMMMd	r(U) MMMM d
+cs	ethiopic	JJm	H:mm
+cs	gregorian	Bh	h B
+cs	gregorian	GG	GG
+cs	gregorian	jjjj	H
+cs	hebrew	jjjjjm	H:mm
+cs	indian	QQQ	QQQ
+cs	islamic	yMMMdv	d. M. y G v
+cs	islamic-civil	MMMM	LLLL
+cs	islamic-civil	yMdd	dd. M. y GGGGG
+cs	japanese	Ez	ccc z
+cs	roc	mm	mm
+cv	buddhist	GyMd	G y.MM.dd
+cv	buddhist	zzzzz	zzzzz
+cv	chinese	jjm	HH:mm
+cv	chinese	yMMMMd	r (U), MMMM, d
+cv	coptic	E	ccc
+cv	dangi	GGGGyMd	r, MMM, d
+cv	dangi	yMd	r.MM.dd
+cv	ethiopic	zzzz	zzzz
+cv	gregorian	Bh	B h
+cv	gregorian	hhm	a hh:mm
+cv	hebrew	hmm	a h:mm
+cv	indian	vvvv	vvvv
+cv	islamic-civil	QQQ	QQQ
+cv	persian	Bhm	B h:mm
+cy	buddhist	GyMd	d/M/y GGGGG
+cy	buddhist	QQQQQ	QQQQQ
+cy	chinese	jjm	HH:mm
+cy	chinese	yMMMMd	r(U) MMMM d
+cy	coptic	JJ	HH
+cy	dangi	E	ccc
+cy	gregorian	BBBBB	BBBBB
+cy	gregorian	Bh	h B
+cy	gregorian	zzz	zzz
+cy	indian	GGGyMd	d/M/y GGG
+cy	islamic	yMMMMM	MMMMM y G
+cy	japanese	yMMMM	MMMM y G
+cy	persian	hmszzzzz	h:mm:ss a zzzzz
+cy	roc	hmszzzz	h:mm:ss a zzzz
+da	buddhist	GyMd	d.M.y GGGGG
+da	buddhist	yMdEEEE	EEEE d.M.y G
+da	chinese	MM	LL
+da	chinese	jjm	HH:mm
+da	chinese	yMMMMd	r(U) MMMM d
+da	ethiopic	BBBBB	BBBBB
+da	ethiopic	zzz	zzz
+da	gregorian	Bh	h B
+da	hebrew	JJJ	HH
+da	indian	zzz	zzz
+da	islamic	yMMMMd	d. MMMM y G
+da	japanese	QQQQ	QQQQ
+da	persian	HHm	HH.mm
+de	buddhist	GyMd	d.M.y GGGGG
+de	buddhist	vvvv	vvvv
+de	chinese	jjjj	HH 'Uhr'
+de	chinese	jjm	HH:mm
+de	chinese	yMMMMd	d. MMMM U
+de	coptic	yMMMMdhmsvvvv	d. MMMM y G, h:mm:ss a vvvv
+de	dangi	jjjjj	HH 'Uhr'
+de	gregorian	Bh	h 'Uhr' B
+de	hebrew	J	HH 'Uhr'
+de	islamic	HHm	HH:mm
+de	japanese	GGGG	GGGG
+de	japanese	yQQQ	QQQ y G
+de	persian	m	m
+dsb	buddhist	GyMd	d.M.y GGGGG
+dsb	buddhist	yMMMdv	d. MMM y G v
+dsb	chinese	jjm	HH:mm
+dsb	chinese	yMMMMd	r(U) MMMM d
+dsb	coptic	yMMMMEEEEd	EEEE, d. MMMM y G
+dsb	dangi	yyyy	r(U)
+dsb	ethiopic	hmszzzzz	h:mm:ss a zzzzz
+dsb	gregorian	Bh	'zeg'. h B
+dsb	gregorian	m	m
+dsb	hebrew	yMdEEEEEE	EEEEEE, d.M.y GGGGG
+dsb	indian	mm	mm
+dsb	islamic	Hm	HH:mm
+dsb	islamic-civil	MMM	LLL
+dsb	persian	Bhm	h:mm B
+dsb	roc	yMMMM	LLLL y G
+el	buddhist	GyMd	d/M/y GGGGG
+el	chinese	J	hh
+el	chinese	jjm	h:mm a
+el	chinese	yMMMMd	r(U) MMMM d
+el	coptic	MMM	LLL
+el	dangi	GG	GG
+el	dangi	yMdHmsv	r-MM-dd HH:mm:ss v
+el	ethiopic	MMMM	LLLL
+el	gregorian	Bh	h B
+el	gregorian	yyyyMd	d/M/yyyy
+el	indian	GGGGyMd	d/M/y GGGG
+el	islamic	Hm	HH:mm
+el	persian	yMMMMdv	d MMMM y G v
+en	buddhist	GyMd	M/d/y G
+en	buddhist	JJJJ	hh
+en	chinese	jjm	h:mm a
+en	chinese	yMMMMd	MMMM d, r(U)
+en	coptic	Bhm	h:mm B
+en	dangi	hmszz	h:mm:ss a zz
+en	gregorian	Bh	h B
+en	gregorian	Hm	HH:mm
+en	indian	yMv	M/y G v
+en	islamic	yMM	MM/y G
+en	persian	HHm	HH:mm
+en	persian	jjjm	h:mm aaaa
+en	roc	yMEdz	E, M/d/y G z
+en_US	buddhist	BBBBBhm	h:mm BBBBB
+en_US	buddhist	E	ccc
+en_US	buddhist	GGG	GGG
+en_US	buddhist	GyMd	M/d/y G
+en_US	buddhist	HH	HH
+en_US	buddhist	JJJJJ	hh
+en_US	buddhist	M	L
+en_US	buddhist	QQQQQ	QQQQQ
+en_US	buddhist	hm	h:mm a
+en_US	buddhist	hmszzzzz	h:mm:ss a zzzzz
+en_US	buddhist	jjjjjm	h:mm aaaaa
+en_US	buddhist	v	v
+en_US	buddhist	yMMMMEEEEdvvvv	EEEE, MMMM d, y G vvvv
+en_US	buddhist	yMdEEEEEE	EEEEEE, M/d/y G
+en_US	buddhist	yyyy	y G
+en_US	chinese	BBBB	BBBB
+en_US	chinese	G	G
+en_US	chinese	GGyMd	MMM d, r
+en_US	chinese	JJJ	hh
+en_US	chinese	JJm	hh:mm
+en_US	chinese	QQQ	QQQ
+en_US	chinese	hh	hh a
+en_US	chinese	hmszzz	h:mm:ss a zzz
+en_US	chinese	jjjjjj	h aaaaa
+en_US	chinese	jjm	h:mm a
+en_US	chinese	s	s
+en_US	chinese	yMMM	MMM r
+en_US	chinese	yMMMMd	MMMM d, r(U)
+en_US	chinese	yMdEEEE	EEEE, M/d/r
+en_US	chinese	yy	rr(U)
+en_US	chinese	zzzzz	zzzzz
+en_US	coptic	Bh	h B
+en_US	ethiopic	GyMd	M/d/y G
+en_US	gregorian	Bh	h B
+en_US	gregorian	EEEEv	cccc v
+en_US	gregorian	GGGGyMd	M/d/y GGGG
+en_US	gregorian	J	hh
+en_US	gregorian	JJJJm	hh:mm
+en_US	gregorian	Q	Q
+en_US	gregorian	dd	dd
+en_US	gregorian	hmsz	h:mm:ss a z
+en_US	gregorian	jjjj	h aaaa
+en_US	gregorian	m	m
+en_US	gregorian	yMEdz	E, M/d/y z
+en_US	gregorian	yMMMdv	MMM d, y v
+en_US	gregorian	yQQQ	QQQ y
+en_US	gregorian	zzz	zzz
+en_US	hebrew	jjm	h:mm a
+en_US	hebrew	yMMMMd	d MMMM y
+en_US	indian	Bh	h B
+en_US	islamic-civil	GyMd	M/d/y G
+en_US	japanese	Bhh	hh B
+en_US	japanese	EEEEE	ccccc
+en_US	japanese	GGGGG	GGGGG
+en_US	japanese	Hm	HH:mm
+en_US	japanese	JJJJJJm	hh:mm
+en_US	japanese	MMM	LLL
+en_US	japanese	hms	h:mm:ss a
+en_US	japanese	jj	h a
+en_US	japanese	jjjm	h:mm aaaa
+en_US	japanese	y	y G
+en_US	japanese	yMMMMdhmsvvvv	MMMM d, y G 'at' h:mm:ss a vvvv
+en_US	japanese	yMv	M/y GGGGG v
+en_US	japanese	z	z
+en_US	persian	GyMd	M/d/y G
+en_US	roc	jjm	h:mm a
+en_US	roc	yMMMMd	MMMM d, y G
+es	buddhist	GyMd	d/M/y GGGGG
+es	chinese	jjm	HH:mm
+es	chinese	s	s
+es	chinese	yMMMMd	r(U) MMMM d
+es	coptic	QQQQ	QQQQ
+es	ethiopic	GGGGGyMd	d/M/y GGGGG
+es	gregorian	Bh	h B
+es	gregorian	yMMMdv	d MMM y v
+es	indian	BBBBhm	h:mm BBBB
+es	islamic	h	h a
+es	islamic	yMdEEEEEE	EEEEEE, d/M/y GGGGG
+es	islamic-civil	zzz	zzz
+es	japanese	E	ccc
+es	japanese	yyyyMd	d/M/y GGGGG
+es	roc	v	v
+et	buddhist	GyMd	d.MM.y GGGGG
+et	chinese	jjm	HH:mm
+et	chinese	yMMMMd	r(U) MMMM d
+et	coptic	M	M
+et	dangi	yMMM	r MMM
+et	ethiopic	d	d
+et	gregorian	Bh	h B
+et	gregorian	jm	HH:mm
+et	hebrew	hmszzz	h:mm:ss a zzz
+et	indian	dd	dd
+et	islamic	HmsS	H:mm:ss,S
+et	islamic-civil	jjjm	HH:mm
+et	roc	M	M
+fa	buddhist	GyMd	M/d/y GGGGG
+fa	chinese	EEEEv	cccc v
+fa	chinese	jjm	HH:mm
+fa	chinese	yMMMMd	r(U) MMMM d
+fa	coptic	hhm	hh:mm a
+fa	dangi	jjjj	HH
+fa	ethiopic	H	H
+fa	ethiopic	yMdEEEEEE	EEEEEE y/M/d GGGGG
+fa	gregorian	Bh	h B
+fa	hebrew	yQQQ	QQQ y G
+fa	indian	mm	mm
+fa	islamic-civil	EEEEE	ccccc
+fa	islamic-civil	jjm	H:mm
+fa	japanese	v	v
+fa	roc	JJJJJJm	H:mm
+fi	buddhist	GyMd	d.M.y G
+fi	buddhist	Hms	H.mm.ss
+fi	chinese	jjm	H.mm
+fi	chinese	yMMMMd	r(U) MMMM d
+fi	coptic	Q	Q
+fi	dangi	yMdd	dd.M.y
+fi	ethiopic	yMMMMM	LLLLL y G
+fi	gregorian	Bh	h B
+fi	hebrew	dd	dd
+fi	indian	QQ	QQ
+fi	indian	yy	yy G
+fi	islamic-civil	Q	Q
+fi	japanese	EEEEv	cccc v
+fi	persian	hm	h.mm a
+fi	roc	jjm	H.mm
+fil	buddhist	GyMd	M/d/y GGGGG
+fil	buddhist	jjjj	h aaaa
+fil	chinese	jjm	h:mm a
+fil	chinese	vvvv	vvvv
+fil	chinese	yMMMMd	r(U) MMMM d
+fil	dangi	BBBBB	BBBBB
+fil	ethiopic	jjj	h aaaa
+fil	gregorian	Bh	h B
+fil	gregorian	yMMMMdv	MMMM d, y v
+fil	hebrew	zzz	zzz
+fil	islamic	EEEEE	ccccc
+fil	islamic	jjjjjm	h:mm aaaaa
+fil	japanese	EEEE	cccc
+fil	persian	JJm	hh:mm
+fil	roc	Ez	ccc z
+fr	buddhist	BBBBBhm	h:mm BBBBB
+fr	buddhist	E	ccc
+fr	buddhist	GGG	GGG
+fr	buddhist	GyMd	dd/MM/y GGGGG
+fr	buddhist	HH	HH
+fr	buddhist	JJJJJ	HH
+fr	buddhist	M	L
+fr	buddhist	QQQQQ	QQQQQ
+fr	buddhist	hm	h:mm a
+fr	buddhist	hmszzzzz	h:mm:ss a zzzzz
+fr	buddhist	jjjjjm	HH:mm
+fr	buddhist	v	v
+fr	buddhist	yMMMMEEEEdvvvv	EEEE d MMMM y G vvvv
+fr	buddhist	yMdEEEEEE	EEEEEE dd/MM/y GGGGG
+fr	buddhist	yyyy	y G
+fr	chinese	BBBB	BBBB
+fr	chinese	G	G
+fr	chinese	GGyMd	d MMM U
+fr	chinese	JJJ	HH
+fr	chinese	JJm	HH:mm
+fr	chinese	QQQ	QQQ
+fr	chinese	hh	hh a
+fr	chinese	hmszzz	h:mm:ss a zzz
+fr	chinese	jjjjjj	HH
+fr	chinese	jjm	HH:mm
+fr	chinese	s	s
+fr	chinese	yMMM	MMM U
+fr	chinese	yMMMMd	r(U) MMMM d
+fr	chinese	yMdEEEE	EEEE d/M/y
+fr	chinese	yy	U
+fr	chinese	zzzzz	zzzzz
+fr	coptic	Bh	h B
+fr	dangi	yMdE	E d/M/y
+fr	ethiopic	GyMd	dd/MM/y GGGGG
+fr	gregorian	Bh	h B
+fr	gregorian	EEEEv	EEEE v
+fr	gregorian	GGGGyMd	dd/MM/y GGGG
+fr	gregorian	J	HH
+fr	gregorian	JJJJm	HH:mm
+fr	gregorian	Q	Q
+fr	gregorian	dd	dd
+fr	gregorian	hmsz	h:mm:ss a z
+fr	gregorian	jjjj	HH
+fr	gregorian	m	m
+fr	gregorian	yMEdz	E dd/MM/y z
+fr	gregorian	yMMMdv	d MMM y v
+fr	gregorian	yQQQ	QQQ y
+fr	gregorian	zzz	zzz
+fr	hebrew	QQQ	QQQ
+fr	hebrew	jjm	HH:mm
+fr	hebrew	yMMMMd	d MMMM y G
+fr	indian	Bh	h B
+fr	indian	JJJJJJm	HH:mm
+fr	islamic	JJJJJ	HH
+fr	islamic-civil	GGGG	GGGG
+fr	islamic-civil	GyMd	dd/MM/y GGGGG
+fr	islamic-civil	jj	HH
+fr	japanese	Bhh	hh B
+fr	japanese	EEEEE	ccccc
+fr	japanese	GGGGG	GGGGG
+fr	japanese	Hm	HH:mm
+fr	japanese	JJJJJJm	HH:mm
+fr	japanese	MMM	LLL
+fr	japanese	hms	h:mm:ss a
+fr	japanese	jj	HH
+fr	japanese	jjjm	HH:mm
+fr	japanese	y	y G
+fr	japanese	yMMMMdhmsvvvv	d MMMM y G h:mm:ss a vvvv
+fr	japanese	yMv	M/y GGGGG v
+fr	japanese	z	z
+fr	persian	GyMd	dd/MM/y GGGGG
+fr	persian	hmszz	h:mm:ss a zz
+fr	roc	GGyMd	dd/MM/y GG
+fr	roc	jjm	HH:mm
+fr	roc	yMMMMd	d MMMM y G
+ga	buddhist	GyMd	M/d/y G
+ga	chinese	jjm	HH:mm
+ga	chinese	yMMMMd	r(U) MMMM d
+ga	chinese	yMMMMdv	r(U) MMMM d v
+ga	coptic	yQQQ	QQQ y G
+ga	dangi	y	r(U)
+ga	gregorian	Bh	h B
+ga	gregorian	v	v
+ga	hebrew	HmsS	HH:mm:ss.S
+ga	islamic	JJJJJJ	HH
+ga	islamic	zz	zz
+ga	japanese	JJm	HH:mm
+ga	persian	jjjjjj	HH
+ga	roc	zzzzz	zzzzz
+gd	buddhist	GyMd	d/M/y GGGGG
+gd	buddhist	yMdEEEE	EEEE, d/M/y
+gd	chinese	QQQQ	QQQQ
+gd	chinese	jjm	HH:mm
+gd	chinese	yMMMMd	r(U) MMMM d
+gd	dangi	Bh	hB
+gd	gregorian	Bh	hB
+gd	gregorian	yMMMMdv	d MMMM y v
+gd	indian	v	v
+gd	islamic-civil	Bhm	h:mmB
+gd	japanese	yMdd	dd/M/y GGGGG
+gd	persian	yQQQQ	QQQQ y G
+gl	buddhist	GyMd	dd/MM/y GGGGG
+gl	buddhist	hh	hh a
+gl	chinese	EEEEEE	cccccc
+gl	chinese	jjm	HH:mm
+gl	chinese	yMMMMd	r(U) MMMM d
+gl	coptic	Hm	HH:mm
+gl	gregorian	Bh	h B
+gl	hebrew	BBBBB	BBBBB
+gl	indian	JJJJJ	HH
+gl	islamic-civil	BBBBhm	h:mm BBBB
+gl	japanese	QQQQ	QQQQ
+gl	roc	yMEdz	E, d/M/y z
+gu	buddhist	GyMd	G y-MM-dd
+gu	chinese	jjm	h:mm a
+gu	chinese	yMMMMd	r(U) MMMM d
+gu	coptic	yMdHmsv	d-MM G y HH:mm:ss v
+gu	dangi	MMMMM	LLLLL
+gu	ethiopic	hm	hh:mm a
+gu	gregorian	Bh	h B
+gu	hebrew	yMMMMdhmsvvvv	d MMMM, G y hh:mm:ss a vvvv
+gu	indian	yMEdz	E, d-MM G y z
+gu	islamic	zz	zz
+gu	japanese	yMM	MM-y G
+gu	persian	h	h a
+gu	persian	yyyy	G y
+ha	buddhist	GyMd	G y-MM-dd
+ha	buddhist	QQQQ	QQQQ
+ha	buddhist	yyyy	G y
+ha	chinese	jjm	HH:mm
+ha	chinese	yMMMMd	r(U) MMMM d
+ha	chinese	yQ	r(U) QQQ
+ha	coptic	HmsS	HH:mm:ss.S
+ha	ethiopic	hmszzzz	h:mm:ss a zzzz
+ha	gregorian	Bh	h B
+ha	gregorian	GGG	GGG
+ha	indian	j	HH
+ha	japanese	hmszzzzz	h:mm:ss a zzzzz
+ha	persian	jjjjjm	HH:mm
+he	buddhist	EEEEEE	cccccc
+he	buddhist	GyMd	d/M/y GGGGG
+he	buddhist	hmszzzzz	h:mm:ss a zzzzz
+he	chinese	jjm	HH:mm
+he	chinese	yMMMMd	r(U) MMMM d
+he	coptic	yMdE	E, d/M/y G
+he	gregorian	Bh	h B
+he	gregorian	Hm	H:mm
+he	indian	hmszzzz	h:mm:ss a zzzz
+he	islamic-civil	Bhm	h:mm B
+he	japanese	yM	M.y G
+he	persian	jjm	H:mm
+hi	buddhist	GyMd	GGGGG d/M/y
+hi	buddhist	yQ	QQQ G y
+hi	chinese	jjjj	h aaaa
+hi	chinese	jjm	h:mm a
+hi	chinese	yMMMMd	r(U) MMMM d
+hi	coptic	yMEdz	G E, d/M/y z
+hi	gregorian	Bh	B h
+hi	gregorian	GGGGGyMd	GGGGG d/M/y
+hi	indian	B	B
+hi	islamic	yyMd	G d/M/yy
+hi	persian	yMMMMEEEEdvvvv	G EEEE, d MMMM y vvvv
+hi	roc	yMdE	G E, d/M/y
+hi_Latn	buddhist	GyMd	dd/MM/y GGGGG
+hi_Latn	buddhist	hmszzz	h:mm:ss a zzz
+hi_Latn	chinese	JJJJJJ	hh
+hi_Latn	chinese	jjm	h:mm a
+hi_Latn	chinese	yMMMMd	d MMMM r(U)
+hi_Latn	coptic	BBBBBhm	h:mm BBBBB
+hi_Latn	ethiopic	BBBBB	BBBBB
+hi_Latn	gregorian	Bh	h B
+hi_Latn	gregorian	Bhm	h:mm B
+hi_Latn	hebrew	JJJ	hh
+hi_Latn	indian	yMMMdv	d MMM, y G v
+hi_Latn	islamic	Jm	hh:mm
+hi_Latn	islamic-civil	yMEdz	E d/M/y G z
+hi_Latn	japanese	yMdd	dd/M/y GGGGG
+hi_Latn	persian	Q	Q
+hi_Latn	roc	BBBBBhm	h:mm BBBBB
+hr	buddhist	GyMd	d. M. y. GGGGG
+hr	buddhist	Q	Q
+hr	chinese	jjm	HH:mm
+hr	chinese	yMMMMd	r(U) MMMM d
+hr	chinese	yMMMMdv	r(U) MMMM d v
+hr	coptic	vvvv	vvvv
+hr	dangi	yMMMMEEEEd	r(U) MMMM d, EEEE
+hr	gregorian	Bh	h B
+hr	gregorian	yMv	MM. y. v
+hr	indian	Ez	ccc z
+hr	islamic	JJ	HH
+hr	islamic	yM	MM. y. GGGGG
+hr	japanese	Jm	HH:mm
+hr	persian	hmsz	hh:mm:ss a (z)
+hr	roc	yMMMdv	d. MMM y. G v
+hsb	buddhist	GyMd	d.M.y GGGGG
+hsb	chinese	jjm	HH:mm
+hsb	chinese	yMMMMd	r(U) MMMM d
+hsb	chinese	zzz	zzz
+hsb	dangi	zzzz	zzzz
+hsb	gregorian	Bh	h 'hodź'. B
+hsb	gregorian	JJJJJJm	H:mm 'hodź'.
+hsb	hebrew	MM	LL
+hsb	hebrew	yMdEEEEEE	EEEEEE, d.M.y GGGGG
+hsb	islamic	Hm	HH:mm
+hsb	persian	GGGGGyMd	d.M.y GGGGG
+hu	buddhist	GyMd	G y. M. d.
+hu	chinese	jjm	HH:mm
+hu	chinese	yMMMMd	r(U) MMMM d
+hu	chinese	yQ	r(U) QQQ
+hu	dangi	jjjjj	HH
+hu	gregorian	Bh	B h
+hu	hebrew	Bh	B h
+hu	islamic	E	ccc
+hu	japanese	MM	LL
+hu	persian	JJm	H:mm
+hu	roc	Ez	ccc z
+hy	buddhist	GyMd	GGGGG dd.MM.y
+hy	buddhist	mm	mm
+hy	chinese	h	h a
+hy	chinese	jjm	HH:mm
+hy	chinese	yMMMMd	r(U) MMMM d
+hy	ethiopic	hms	h:mm:ss a
+hy	gregorian	Bh	B h-ին
+hy	hebrew	BBBBB	BBBBB
+hy	islamic	jjjjjjm	H:mm
+hy	islamic-civil	hm	h:mm a
+hy	japanese	GGyMd	GG dd.MM.y
+hy	japanese	yQ	G y թ, QQQ
+hy	persian	Jm	H:mm
+hy	roc	BBBBhm	BBBB h:mm-ին
+id	buddhist	GyMd	d/M/y G
+id	chinese	jjm	HH:mm
+id	chinese	yMMMMd	r(U) MMMM d
+id	chinese	zzz	zzz
+id	dangi	JJJJJJ	HH
+id	dangi	yy	rr(U)
+id	gregorian	Bh	h B
+id	indian	GG	GG
+id	indian	yy	yy G
+id	japanese	z	z
+id	roc	HHm	HH.mm
+ig	buddhist	GyMd	G y-MM-dd
+ig	buddhist	JJJJJm	HH:mm
+ig	chinese	G	G
+ig	chinese	jjm	HH:mm
+ig	chinese	yMMMMd	r(U) MMMM d
+ig	dangi	JJJJJm	HH:mm
+ig	ethiopic	Ez	ccc z
+ig	gregorian	Bh	h B
+ig	gregorian	hmszzzz	h:mm:ss a zzzz
+ig	indian	yMEdz	E, M/d/y z
+ig	islamic	MM	LL
+ig	islamic-civil	zzz	zzz
+ig	japanese	U	y
+ig	persian	hmszzzzz	h:mm:ss a zzzzz
+ig	roc	zzz	zzz
+is	buddhist	GyMd	d.M.y G
+is	buddhist	yMMMM	MMMM y G
+is	chinese	jjm	HH:mm
+is	chinese	yMMMMd	r(U) MMMM d
+is	coptic	mm	mm
+is	dangi	yyMd	rr-MM-dd
+is	gregorian	Bh	h B
+is	gregorian	v	v
+is	persian	yMd	d.M.y G
+it	buddhist	GyMd	d/M/y GGGGG
+it	chinese	jjm	HH:mm
+it	chinese	yMMMMd	r(U) MMMM d
+it	coptic	yMMMM	MMMM y G
+it	ethiopic	hmszzzzz	hh:mm:ss a zzzzz
+it	gregorian	Bh	h B
+it	gregorian	MMM	LLL
+it	hebrew	GG	GG
+it	hebrew	yQ	QQQ y G
+it	indian	yMMM	MMM y G
+it	islamic	HmsS	HH:mm:ss,S
+it	islamic-civil	QQQQQ	QQQQQ
+it	roc	m	m
+ja	buddhist	BBBBBhm	BBBBBK:mm
+ja	buddhist	E	ccc
+ja	buddhist	GGG	GGG
+ja	buddhist	GyMd	GGGGy年M月d日
+ja	buddhist	HH	HH時
+ja	buddhist	JJJJJ	H時
+ja	buddhist	M	M月
+ja	buddhist	QQQQQ	QQQQQ
+ja	buddhist	hm	aK:mm
+ja	buddhist	hmszzzzz	aK:mm:ss zzzzz
+ja	buddhist	jjjjjm	H:mm
+ja	buddhist	v	v
+ja	buddhist	yMMMMEEEEdvvvv	GGGGy年M月d日EEEE vvvv
+ja	buddhist	yMdEEEEEE	GGGGy年M/d(EEEEEE)
+ja	buddhist	yyyy	GGGGy年
+ja	chinese	BBBB	BBBB
+ja	chinese	G	G
+ja	chinese	GGyMd	U-M-d
+ja	chinese	JJJ	H時
+ja	chinese	JJm	H:mm
+ja	chinese	QQQ	QQQ
+ja	chinese	hh	aKK時
+ja	chinese	hmszzz	aK:mm:ss zzz
+ja	chinese	jjjjjj	H時
+ja	chinese	jjm	H:mm
+ja	chinese	s	s
+ja	chinese	yMMM	U年MMM
+ja	chinese	yMMMMd	r(U)年MMMMd日
+ja	chinese	yMdEEEE	U年M月d日EEEE
+ja	chinese	yy	U年
+ja	chinese	zzzzz	zzzzz
+ja	coptic	Bh	BK時
+ja	coptic	yyMd	GGGGGyy/M/d
+ja	ethiopic	GyMd	GGGGGy/M/d
+ja	ethiopic	HH	HH時
+ja	ethiopic	zzzz	zzzz
+ja	gregorian	Bh	BK時
+ja	gregorian	EEEEv	cccc v
+ja	gregorian	GGGGyMd	GGGGy/M/d
+ja	gregorian	J	H時
+ja	gregorian	JJJJm	H:mm
+ja	gregorian	Q	Q
+ja	gregorian	dd	dd日
+ja	gregorian	hmsz	aK:mm:ss z
+ja	gregorian	jjjj	H時
+ja	gregorian	m	m
+ja	gregorian	yMEdz	y/M/d(E) z
+ja	gregorian	yMMMdv	y年M月d日 v
+ja	gregorian	yQQQ	y/QQQ
+ja	gregorian	zzz	zzz
+ja	hebrew	jjjj	H時
+ja	hebrew	jjm	H:mm
+ja	hebrew	yMMMMd	Gy年M月d日
+ja	indian	Bh	BK時
+ja	indian	JJJJ	H時
+ja	islamic	GGGGGyMd	GGGGGy/M/d
+ja	islamic-civil	GyMd	GGGGGy/M/d
+ja	islamic-civil	yyyyMd	GGGGGy/M/d
+ja	japanese	Bhh	BKK時
+ja	japanese	EEEEE	ccccc
+ja	japanese	GGGGG	GGGGG
+ja	japanese	Hm	H:mm
+ja	japanese	JJJJJJm	H:mm
+ja	japanese	MMM	M月
+ja	japanese	hms	aK:mm:ss
+ja	japanese	jj	H時
+ja	japanese	jjjm	H:mm
+ja	japanese	y	Gy年
+ja	japanese	yMMMMdhmsvvvv	Gy年M月d日 aK:mm:ss vvvv
+ja	japanese	yMv	GGGGGy/M v
+ja	japanese	z	z
+ja	persian	GyMd	GGGGGy/M/d
+ja	roc	Jm	H:mm
+ja	roc	jjm	H:mm
+ja	roc	yMMMMd	Gy年M月d日
+jv	buddhist	GyMd	GGGGG dd-MM-y
+jv	buddhist	yMdEEEEE	EEEEE, dd - MM - y GGGGG
+jv	chinese	jjm	HH:mm
+jv	chinese	yMMMMd	r(U) MMMM d
+jv	coptic	BBBBB	BBBBB
+jv	coptic	yMv	MM - y GGGGG v
+jv	ethiopic	EEEEE	ccccc
+jv	ethiopic	jm	HH:mm
+jv	gregorian	Bh	h B
+jv	gregorian	zzzz	zzzz
+jv	indian	JJJJJJm	HH:mm
+jv	islamic-civil	QQ	QQ
+jv	japanese	Ez	ccc z
+jv	persian	hmszzzz	h:mm:ss a zzzz
+jv	roc	GGGGyMd	GGGG dd-MM-y
+jv	roc	yy	yy G
+ka	buddhist	GyMd	GGGGG d.M.y
+ka	chinese	G	G
+ka	chinese	jjm	HH:mm
+ka	chinese	yMMMMd	r(U) MMMM d
+ka	coptic	h	h a
+ka	dangi	jjm	HH:mm
+ka	gregorian	Bh	h B
+ka	gregorian	Bhh	hh B
+ka	hebrew	HmsS	HH:mm:ss,S
+ka	islamic	hmszzzzz	h:mm:ss a zzzzz
+ka	islamic-civil	v	v
+ka	japanese	JJJJm	HH:mm
+ka	japanese	jm	HH:mm
+ka	persian	JJJJJJ	HH
+ka	roc	EEEEv	cccc v
+kk	buddhist	GyMd	d/M/y GGGGG
+kk	chinese	M	L
+kk	chinese	jjm	HH:mm
+kk	chinese	yMMMMd	r(U) MMMM d
+kk	dangi	GGGyMd	r MMM d
+kk	ethiopic	yMMMMEEEEd	G y 'ж'. d MMMM, EEEE
+kk	gregorian	Bh	B h
+kk	gregorian	hmm	h:mm a
+kk	hebrew	QQQQQ	QQQQQ
+kk	islamic	JJJJJ	HH
+kk	islamic-civil	QQ	QQ
+kk	islamic-civil	yy	G yy 'ж'.
+kk	roc	dd	dd
+kk_Arab	buddhist	GyMd	M/d/y GGGGG
+kk_Arab	buddhist	JJJJ	HH
+kk_Arab	chinese	GGGG	GGGG
+kk_Arab	chinese	jjm	HH:mm
+kk_Arab	chinese	yM	r-MM
+kk_Arab	chinese	yMMMMd	r(U) MMMM d
+kk_Arab	coptic	yMEdz	E، M/d/y GGGGG z
+kk_Arab	ethiopic	Bh	h B
+kk_Arab	gregorian	Bh	h B
+kk_Arab	indian	hmszz	h:mm:ss a zz
+kk_Arab	islamic	yyyyMd	M/d/y GGGGG
+kk_Arab	persian	M	L
+kk_Cyrl	buddhist	GyMd	d/M/y GGGGG
+kk_Cyrl	chinese	EEEEv	cccc v
+kk_Cyrl	chinese	jjm	HH:mm
+kk_Cyrl	chinese	yMMMMd	r(U) MMMM d
+kk_Cyrl	coptic	jjjjjjm	HH:mm
+kk_Cyrl	dangi	hmszzz	h:mm:ss a zzz
+kk_Cyrl	ethiopic	hmsz	h:mm:ss a z
+kk_Cyrl	gregorian	Bh	B h
+kk_Cyrl	gregorian	MMMMM	LLLLL
+kk_Cyrl	hebrew	H	HH
+kk_Cyrl	hebrew	yMdEEEEEE	GGGGG dd.MM.y, EEEEEE
+kk_Cyrl	indian	ss	ss
+kk_Cyrl	islamic-civil	EEEEE	ccccc
+kk_Cyrl	japanese	zzzzz	zzzzz
+kk_Cyrl	roc	U	G y 'ж'.
+km	buddhist	GyMd	G y-MM-dd
+km	buddhist	JJJJJm	hh:mm
+km	buddhist	y	y G
+km	chinese	jjm	h:mm a
+km	chinese	yMMMMd	r(U) MMMM d
+km	coptic	MM	LL
+km	ethiopic	Bhm	h:mm B
+km	gregorian	Bh	h B
+km	hebrew	yMdE	E d/M/y GGGGG
+km	islamic	zz	zz
+km	persian	GGyMd	GG y-MM-dd
+km	roc	yMv	M/y GGGGG v
+kn	buddhist	GyMd	G y-MM-dd
+kn	chinese	jjm	h:mm a
+kn	chinese	yMMMMd	r(U) MMMM d
+kn	coptic	yMM	MM-y G
+kn	dangi	jjjjjj	h aaaaa
+kn	ethiopic	MM	LL
+kn	gregorian	Bh	h B
+kn	gregorian	MMM	LLL
+kn	hebrew	QQQQ	QQQQ
+kn	indian	EEEE	cccc
+kn	islamic	Bhm	h:mm B
+kn	islamic-civil	MMMMM	LLLLL
+kn	japanese	B	B
+kn	japanese	zzz	zzz
+kn	roc	QQQQQ	QQQQQ
+ko	buddhist	BBBBBhm	BBBBB h:mm
+ko	buddhist	E	ccc
+ko	buddhist	GGG	GGG
+ko	buddhist	GyMd	GGGGG y/M/d
+ko	buddhist	HH	HH시
+ko	buddhist	JJJJJ	h시
+ko	buddhist	M	M월
+ko	buddhist	QQQQQ	QQQQQ
+ko	buddhist	hm	a h:mm
+ko	buddhist	hmszzzzz	a h:mm:ss zzzzz
+ko	buddhist	jjjjjm	aaaaa h:mm
+ko	buddhist	v	v
+ko	buddhist	yMMMMEEEEdvvvv	G y년 MMMM d일 EEEE vvvv
+ko	buddhist	yMdEEEEEE	G y/M/d EEEEEE
+ko	buddhist	yyyy	G y년
+ko	chinese	BBBB	BBBB
+ko	chinese	G	G
+ko	chinese	GGyMd	r년 MMM d일
+ko	chinese	JJJ	h시
+ko	chinese	JJm	hh:mm
+ko	chinese	QQQ	QQQ
+ko	chinese	hh	a hh시
+ko	chinese	hmszzz	a h:mm:ss zzz
+ko	chinese	jjjjjj	aaaaa h시
+ko	chinese	jjm	a h:mm
+ko	chinese	s	s
+ko	chinese	yMMM	r년(U년) MMM
+ko	chinese	yMMMMd	r년(U년) MMMM d일
+ko	chinese	yMdEEEE	r. M. d. EEEE
+ko	chinese	yy	rr년(U년)
+ko	chinese	zzzzz	zzzzz
+ko	coptic	Bh	B h시
+ko	coptic	hmszzzz	a h:mm:ss zzzz
+ko	ethiopic	GyMd	GGGGG y/M/d
+ko	ethiopic	y	G y년
+ko	gregorian	Bh	B h시
+ko	gregorian	EEEEv	cccc v
+ko	gregorian	GGGGyMd	GGGG y/M/d
+ko	gregorian	J	h시
+ko	gregorian	JJJJm	hh:mm
+ko	gregorian	Q	Q
+ko	gregorian	dd	dd일
+ko	gregorian	hmsz	a h:mm:ss z
+ko	gregorian	jjjj	aaaa h시
+ko	gregorian	m	m
+ko	gregorian	yMEdz	y/M/d E z
+ko	gregorian	yMMMdv	y년 MMM d일 v
+ko	gregorian	yQQQ	y년 QQQ
+ko	gregorian	zzz	zzz
+ko	hebrew	jjm	a h:mm
+ko	hebrew	yMM	G y/MM
+ko	hebrew	yMMMMd	G y년 M월 d일
+ko	indian	Bh	B h시
+ko	indian	jjjjjjm	aaaaa h:mm
+ko	islamic	Hms	HH:mm:ss
+ko	islamic-civil	GyMd	GGGGG y/M/d
+ko	islamic-civil	JJ	h시
+ko	islamic-civil	yM	G y/M
+ko	japanese	Bhh	B hh시
+ko	japanese	EEEEE	ccccc
+ko	japanese	GGGGG	GGGGG
+ko	japanese	Hm	HH:mm
+ko	japanese	JJJJJJm	hh:mm
+ko	japanese	MMM	LLL
+ko	japanese	hms	a h:mm:ss
+ko	japanese	jj	a h시
+ko	japanese	jjjm	aaaa h:mm
+ko	japanese	y	G y년
+ko	japanese	yMMMMdhmsvvvv	G y년 MMMM d일 a h:mm:ss vvvv
+ko	japanese	yMv	G y/M v
+ko	japanese	z	z
+ko	persian	GyMd	GGGGG y/M/d
+ko	persian	z	z
+ko	roc	jjm	a h:mm
+ko	roc	yMMMMd	G y년 MMMM d일
+ko	roc	yy	G yy년
+kok	buddhist	GyMd	d-M-y GGGGG
+kok	chinese	BBBBB	BBBBB
+kok	chinese	jjm	h:mm a
+kok	chinese	yMMMMd	r(U) MMMM d
+kok	coptic	EEEEE	ccccc
+kok	dangi	BBBB	BBBB
+kok	dangi	mm	mm
+kok	ethiopic	H	HH
+kok	ethiopic	yy	yy G
+kok	gregorian	Bh	h B
+kok	hebrew	vvvv	vvvv
+kok	indian	ss	ss
+kok	islamic-civil	JJJJJJm	hh:mm
+kok	persian	yMEdz	E, d-M-y GGGGG z
+kok	roc	QQQQQ	QQQQQ
+kok_Deva	buddhist	BBBBhm	h:mm BBBB
+kok_Deva	buddhist	GyMd	d-M-y GGGGG
+kok_Deva	chinese	jjjjm	h:mm aaaa
+kok_Deva	chinese	jjm	h:mm a
+kok_Deva	chinese	yMMMMd	r(U) MMMM d
+kok_Deva	dangi	GGG	GGG
+kok_Deva	ethiopic	HHm	HH:mm
+kok_Deva	ethiopic	yyyyMd	d-M-y GGGGG
+kok_Deva	gregorian	Bh	h B
+kok_Deva	gregorian	yMdd	dd-M-y
+kok_Deva	hebrew	jjjm	aaaa h:mm
+kok_Deva	indian	JJJJm	hh:mm
+kok_Deva	indian	yMMMMd	d MMMM, y G
+kok_Deva	islamic-civil	GG	GG
+kok_Deva	islamic-civil	yQ	QQQ y G
+kok_Deva	persian	yMMMdv	d MMM, y G v
+kok_Deva	roc	hmsz	a h:mm:ss z
+ky	buddhist	GyMd	G y-MM-dd
+ky	buddhist	jjjjjm	HH:mm
+ky	chinese	jjm	HH:mm
+ky	chinese	yMMMMd	r(U) MMMM d
+ky	coptic	GGGGyMd	GGGG y-MM-dd
+ky	dangi	yMMMMEEEEdvvvv	r(U) MMMM d, EEEE vvvv
+ky	gregorian	Bh	h B
+ky	gregorian	hmszz	h:mm:ss a zz
+ky	indian	yMEdz	EEE, dd.MM.y, G z
+ky	islamic-civil	hmszz	h:mm:ss a zz
+ky	japanese	yQQQQ	G y-'ж'. QQQQ
+ky	persian	JJJJJJ	HH
+ky	persian	yyyy	y-G
+ky	roc	jjjjj	HH
+lo	buddhist	GyMd	d/M/GGGGG y
+lo	chinese	jjjjj	HH
+lo	chinese	jjm	HH:mm
+lo	chinese	yMMMMd	r(U) MMMM d
+lo	coptic	M	L
+lo	dangi	hmm	h:mm a
+lo	ethiopic	hmsz	h:mm:ss a z
+lo	gregorian	Bh	h B
+lo	hebrew	JJ	HH
+lo	indian	zz	zz
+lo	islamic-civil	hhm	hh mm a
+lo	japanese	J	HH
+lo	roc	jjm	HH:mm
+lt	buddhist	GyMd	y-MM-dd G
+lt	chinese	JJm	HH:mm
+lt	chinese	jjm	HH:mm
+lt	chinese	yMMMMd	r(U) MMMM d
+lt	coptic	yMMMdv	y MMM d G v
+lt	ethiopic	jjjm	HH:mm
+lt	gregorian	Bh	h B
+lt	gregorian	JJJJJJ	HH
+lt	hebrew	Q	Q
+lt	indian	yMMMMEEEEdvvvv	y MMMM d G, EEEE vvvv
+lt	islamic-civil	JJJJ	HH
+lt	japanese	yMEdz	y-MM-dd G, E z
+lv	buddhist	EEEEE	ccccc
+lv	buddhist	GyMd	dd-MM-y GGGGG
+lv	chinese	jjm	HH:mm
+lv	chinese	yMMMMd	r(U) MMMM d
+lv	coptic	GG	GG
+lv	coptic	yQ	y. 'g'. QQQ G
+lv	ethiopic	Bhm	h:mm B
+lv	gregorian	Bh	h B
+lv	gregorian	jjjjj	HH
+lv	hebrew	HmsS	HH:mm:ss,S
+lv	islamic	H	HH
+lv	islamic-civil	hms	h:mm:ss a
+lv	japanese	jjjm	HH:mm
+lv	persian	hmsz	h:mm:ss a z
+lv	roc	jjjjj	HH
+mk	buddhist	GyMd	d.M.y 'г'. GGGGG
+mk	chinese	BBBBhm	h:mm BBBB
+mk	chinese	jjm	HH:mm
+mk	chinese	yMMMMd	r(U) MMMM d
+mk	coptic	hh	hh a
+mk	dangi	M	L
+mk	ethiopic	G	G
+mk	gregorian	Bh	h B
+mk	gregorian	yMMMdv	d MMM y 'г'. v
+mk	hebrew	yMMMMdhmsvvvv	dd MMMM y 'г'. G h:mm:ss a vvvv
+mk	indian	yMMMMdv	d MMMM y 'г'. G v
+mk	islamic-civil	BBBBB	BBBBB
+mk	persian	JJJJJJ	H
+mk	persian	yMdd	dd.M.y 'г'. G
+mk	roc	zzz	zzz
+ml	buddhist	GyMd	G y/M/d
+ml	chinese	jjm	h:mm a
+ml	chinese	yMMMMd	r(U) MMMM d
+ml	chinese	yMv	r-MM v
+ml	dangi	EEEEEE	cccccc
+ml	dangi	jjjj	h aaaa
+ml	ethiopic	dd	dd
+ml	gregorian	Bh	B h
+ml	gregorian	EEEEE	ccccc
+ml	gregorian	m	m
+ml	hebrew	mm	mm
+ml	islamic-civil	U	G y
+ml	japanese	v	v
+ml	roc	EEEEE	ccccc
+ml	roc	jjjjjm	h:mm aaaaa
+mn	buddhist	GyMd	GGGGG y.MM.dd
+mn	chinese	jjm	HH:mm
+mn	chinese	yMMMMd	r(U) MMMM d
+mn	coptic	GGGGG	GGGGG
+mn	ethiopic	Hms	HH:mm:ss
+mn	gregorian	BBBBBhm	BBBBB h:mm
+mn	gregorian	Bh	B h 'ц'
+mn	hebrew	jjj	HH 'ц'
+mn	islamic	yMMMMEEEEdvvvv	G y 'оны' MM-'р' 'сарын' d, EEEE vvvv
+mn	japanese	d	d
+mn	persian	HHm	HH:mm
+mn	roc	Ez	ccc z
+mr	buddhist	GGyMd	d/M/y GG
+mr	buddhist	GyMd	d/M/y GGGGG
+mr	buddhist	yMMMMM	MMMMM y G
+mr	chinese	jjjjjj	h aaaaa
+mr	chinese	jjm	h:mm a
+mr	chinese	yMMMMd	r(U) MMMM d
+mr	coptic	s	s
+mr	ethiopic	yMMMdv	d MMM, y G v
+mr	gregorian	Bh	B h
+mr	gregorian	s	s
+mr	islamic	E	ccc
+mr	japanese	GGGGyMd	d/M/y GGGG
+mr	japanese	yQQQ	QQQ y G
+mr	persian	jm	h:mm a
+mr	roc	GyMd	d/M/y GGGGG
+ms	buddhist	GyMd	d/M/y GGGGG
+ms	chinese	BBBBhm	h:mm BBBB
+ms	chinese	jjm	h:mm a
+ms	chinese	yMMMMd	r(U) MMMM d
+ms	coptic	jj	h a
+ms	gregorian	Bh	h B
+ms	hebrew	BBBBhm	h:mm BBBB
+ms	islamic	H	HH
+ms	islamic-civil	hmszz	h:mm:ss a zz
+ms	japanese	HHm	HH:mm
+ms	persian	yMMM	MMM y G
+ms	roc	jjjjj	h aaaaa
+my	buddhist	GyMd	GGGGG y/M/d
+my	chinese	EEEEE	ccccc
+my	chinese	jjm	HH:mm
+my	chinese	yMMMMd	r(U) MMMM d
+my	chinese	yQQQQ	r(U) QQQQ
+my	dangi	hmss	h:mm:ss a
+my	ethiopic	jm	HH:mm
+my	gregorian	Bh	B h
+my	gregorian	h	a h
+my	indian	HHm	HH:mm
+my	islamic-civil	GG	GG
+my	islamic-civil	yy	G yy
+my	japanese	Ez	ccc z
+my	persian	jjjjj	HH
+my	roc	yQQQ	G y QQQ
+ne	buddhist	GyMd	G y-MM-dd
+ne	chinese	JJJ	HH
+ne	chinese	jjm	HH:mm
+ne	chinese	yMMMMd	r(U) MMMM d
+ne	coptic	Jm	HH:mm
+ne	dangi	dd	dd
+ne	dangi	yQQQ	r(U) QQQ
+ne	gregorian	Bh	h B
+ne	gregorian	jjjjjm	HH:mm
+ne	hebrew	JJJJ	HH
+ne	indian	yMdEEEE	G y-MM-dd, EEEE
+ne	islamic-civil	E	ccc
+ne	persian	GGGGG	GGGGG
+nl	buddhist	GyMd	d/M/y GGGGG
+nl	buddhist	JJJJJJm	HH:mm
+nl	chinese	jjm	HH:mm
+nl	chinese	yMMMMd	d MMMM r(U)
+nl	coptic	hh	hh a
+nl	dangi	QQQ	QQQ
+nl	gregorian	Bh	h B
+nl	gregorian	J	HH
+nl	indian	GGGGG	GGGGG
+nl	islamic-civil	Bhh	hh B
+nl	persian	QQQQ	QQQQ
+nl	roc	jjj	HH
+nn	buddhist	GyMd	dd.MM.y G
+nn	chinese	Q	Q
+nn	chinese	jjm	HH:mm
+nn	chinese	yMMMMd	r(U) MMMM d
+nn	coptic	yMv	M.y G v
+nn	ethiopic	Q	Q
+nn	gregorian	Bh	h B
+nn	gregorian	JJJJJJ	HH
+nn	hebrew	E	ccc
+nn	indian	M	L.
+nn	islamic-civil	EEEE	cccc
+nn	islamic-civil	hmszzz	h:mm:ss a zzz
+nn	persian	B	B
+nn	roc	MMMM	LLLL
+no	buddhist	GyMd	dd.MM.y G
+no	buddhist	JJJJJJ	HH
+no	chinese	JJ	HH
+no	chinese	jjm	HH:mm
+no	chinese	yMMM	MMM r(U)
+no	chinese	yMMMMd	r(U) MMMM d
+no	ethiopic	JJJ	HH
+no	gregorian	Bh	h B
+no	gregorian	hmss	h:mm:ss a
+no	hebrew	yMv	M.y G v
+no	islamic	jjjjjm	HH:mm
+no	islamic-civil	Hm	HH:mm
+no	japanese	JJJJ	HH
+no	persian	yyMd	d.M.yy G
+or	buddhist	GyMd	G y-MM-dd
+or	buddhist	JJJ	hh
+or	chinese	jjm	h:mm a
+or	chinese	yMMMMd	r(U) MMMM d
+or	coptic	JJJm	hh:mm
+or	dangi	JJ	hh
+or	dangi	yMMMMM	r MMMMM
+or	ethiopic	hmsz	h:mm:ss a z
+or	gregorian	Bh	h B
+or	gregorian	JJJJm	hh:mm
+or	hebrew	EEEE	cccc
+or	indian	JJ	hh
+or	indian	zzzz	zzzz
+or	islamic	yMMMMdhmsvvvv	MMMM d, y G, h:mm:ss a vvvv
+or	japanese	Hms	HH:mm:ss
+or	persian	G	G
+pa	buddhist	BBBB	BBBB
+pa	buddhist	GyMd	d/M/GGGGG y
+pa	chinese	EEEEEE	cccccc
+pa	chinese	jjm	h:mm a
+pa	chinese	yMMMMd	r(U) MMMM d
+pa	chinese	yMdEEEEEE	r-MM-dd, EEEEEE
+pa	coptic	Hm	HH:mm
+pa	dangi	jjjjj	h aaaaa
+pa	ethiopic	jjjjj	h aaaaa
+pa	gregorian	Bh	B h
+pa	indian	Bhh	B hh
+pa	islamic	QQQ	QQQ
+pa	japanese	HH	HH
+pa	persian	yyyyMd	d/M/y GGGGG
+pa_Guru	buddhist	GyMd	d/M/GGGGG y
+pa_Guru	buddhist	yMMMdv	d MMM y G v
+pa_Guru	chinese	jjm	h:mm a
+pa_Guru	chinese	yMMMMd	r(U) MMMM d
+pa_Guru	chinese	zzzzz	zzzzz
+pa_Guru	coptic	yMMMMd	d MMMM y G
+pa_Guru	dangi	yQ	r(U) QQQ
+pa_Guru	ethiopic	h	h a
+pa_Guru	gregorian	Bh	B h
+pa_Guru	gregorian	Q	Q
+pa_Guru	hebrew	hmm	h:mm a
+pa_Guru	indian	MMMM	LLLL
+pa_Guru	islamic	hm	h:mm a
+pa_Guru	islamic-civil	yMMMMEEEEdvvvv	EEEE, d MMMM y G vvvv
+pa_Guru	persian	GGGGG	GGGGG
+pa_Guru	roc	M	L
+pcm	buddhist	GyMd	G y-MM-dd
+pcm	chinese	Hm	HH:mm
+pcm	chinese	jjm	HH:mm
+pcm	chinese	yMMMMd	r(U) MMMM d
+pcm	coptic	QQ	QQ
+pcm	coptic	yQ	G y QQQ
+pcm	dangi	yyyyMd	r-MM-dd
+pcm	gregorian	Bh	h B
+pcm	gregorian	Hms	HH:mm:ss
+pcm	indian	GGGyMd	GGG y-MM-dd
+pcm	islamic	yMdd	G y/MM/dd
+pcm	islamic-civil	jjjjj	HH
+pcm	japanese	yyyyMd	G y/MM/dd
+pcm	roc	B	B
+pcm	roc	zzzzz	zzzzz
+pl	buddhist	GyMd	dd.MM.y GGGGG
+pl	chinese	jjjjm	HH:mm
+pl	chinese	jjm	HH:mm
+pl	chinese	yMMMMd	r(U) MMMM d
+pl	coptic	j	HH
+pl	ethiopic	jm	HH:mm
+pl	gregorian	Bh	h B
+pl	gregorian	jjjj	HH
+pl	hebrew	jjjjjm	HH:mm
+pl	indian	JJJm	HH:mm
+pl	islamic-civil	MM	LL
+pl	persian	Bh	h B
+ps	buddhist	GyMd	G y/MM/dd
+ps	chinese	j	HH
+ps	chinese	jjm	HH:mm
+ps	chinese	yMMMMd	r(U) MMMM d
+ps	coptic	yyyyMd	G y/MM/dd
+ps	ethiopic	yMdd	G y/MM/dd
+ps	gregorian	Bh	h B
+ps	gregorian	jjjm	HH:mm
+ps	indian	JJ	HH
+ps	indian	yMdHmsv	G y/MM/dd HH:mm:ss v
+pt	buddhist	GyMd	dd/MM/y GGGGG
+pt	buddhist	yMEdz	E, dd/MM/y GGGGG z
+pt	chinese	jjm	HH:mm
+pt	chinese	yMMMMd	d 'de' MMMM 'de' U
+pt	dangi	Ez	ccc z
+pt	ethiopic	y	y G
+pt	gregorian	Bh	h B
+pt	gregorian	h	h a
+pt	hebrew	Q	Q
+pt	indian	jjjjjm	HH:mm
+pt	islamic-civil	BBBB	BBBB
+pt	islamic-civil	yQQQ	G y QQQ
+pt	persian	hmszzzz	h:mm:ss a zzzz
+pt	roc	yQ	G y QQQ
+qu	buddhist	GyMd	d/M/y GGGGG
+qu	chinese	jjm	h:mm a
+qu	chinese	yMMMMd	r(U) MMMM d
+qu	coptic	Bhh	hh B
+qu	dangi	yMMMMdv	r(U) MMMM d v
+qu	gregorian	Bh	h B
+qu	gregorian	GGGG	GGGG
+qu	indian	hhm	hh:mm a
+qu	islamic	jjjjj	h aaaaa
+qu	islamic-civil	dd	dd
+qu	japanese	hm	h:mm a
+qu	persian	zzz	zzz
+qu	roc	yMdd	dd/MM/y GGGGG
+ro	buddhist	GyMd	dd.MM.y G
+ro	buddhist	yMMM	MMM y G
+ro	chinese	jjm	HH:mm
+ro	chinese	yMMMMd	r(U) MMMM d
+ro	coptic	yMMMMdhmsvvvv	d MMMM y G, h:mm:ss a vvvv
+ro	gregorian	Bh	h B
+ro	hebrew	Bhh	hh B
+ro	indian	hms	h:mm:ss a
+ro	islamic	jjjjm	HH:mm
+ro	islamic-civil	yMMMMdhmsvvvv	d MMMM y G, h:mm:ss a vvvv
+ro	japanese	JJJJJJ	HH
+ro	persian	JJJJJJm	HH:mm
+ro	roc	GGGyMd	dd.MM.y GGG
+ru	buddhist	BBBBBhm	h:mm BBBBB
+ru	buddhist	E	ccc
+ru	buddhist	GGG	GGG
+ru	buddhist	GyMd	dd.MM.y G
+ru	buddhist	HH	HH
+ru	buddhist	JJJJJ	HH
+ru	buddhist	M	L
+ru	buddhist	QQQQQ	QQQQQ
+ru	buddhist	hm	h:mm a
+ru	buddhist	hmszzzzz	h:mm:ss a zzzzz
+ru	buddhist	jjjjjm	HH:mm
+ru	buddhist	v	v
+ru	buddhist	yMMMMEEEEdvvvv	EEEE, d MMMM y 'г'. G vvvv
+ru	buddhist	yMdEEEEEE	EEEEEE, dd.MM.y G
+ru	buddhist	yyyy	y 'г'. G
+ru	chinese	BBBB	BBBB
+ru	chinese	G	G
+ru	chinese	GGyMd	d MMM U
+ru	chinese	JJJ	H
+ru	chinese	JJm	H:mm
+ru	chinese	QQQ	QQQ
+ru	chinese	hh	hh a
+ru	chinese	hmszzz	h:mm:ss a zzz
+ru	chinese	jjjjjj	H
+ru	chinese	jjm	H:mm
+ru	chinese	s	s
+ru	chinese	yMMM	LLL U
+ru	chinese	yMMMMd	r(U) MMMM d
+ru	chinese	yMdEEEE	EEEE, dd.MM.y
+ru	chinese	yy	U
+ru	chinese	zzzzz	zzzzz
+ru	coptic	Bh	h B
+ru	ethiopic	EEEEEE	cccccc
+ru	ethiopic	GyMd	dd.MM.y G
+ru	ethiopic	hmszzz	h:mm:ss a zzz
+ru	gregorian	Bh	h B
+ru	gregorian	EEEEv	cccc v
+ru	gregorian	GGGGyMd	dd.MM.y GGGG
+ru	gregorian	J	H
+ru	gregorian	JJJJm	HH:mm
+ru	gregorian	Q	Q
+ru	gregorian	dd	dd
+ru	gregorian	hmsz	h:mm:ss a z
+ru	gregorian	jjjj	H
+ru	gregorian	m	m
+ru	gregorian	yMEdz	ccc, dd.MM.y z
+ru	gregorian	yMMMdv	d MMM y 'г'. v
+ru	gregorian	yQQQ	QQQ y 'г'.
+ru	gregorian	zzz	zzz
+ru	hebrew	JJJJJJ	HH
+ru	hebrew	jjm	HH:mm
+ru	hebrew	yMMMMd	d MMMM y 'г'. G
+ru	indian	Bh	h B
+ru	indian	JJJJJJ	HH
+ru	islamic	s	s
+ru	islamic-civil	GyMd	dd.MM.y G
+ru	islamic-civil	yyyyMd	dd.MM.y G
+ru	japanese	Bhh	hh B
+ru	japanese	EEEEE	ccccc
+ru	japanese	GGGGG	GGGGG
+ru	japanese	Hm	HH:mm
+ru	japanese	JJJJJJm	HH:mm
+ru	japanese	MMM	LLL
+ru	japanese	hms	h:mm:ss a
+ru	japanese	jj	HH
+ru	japanese	jjjm	HH:mm
+ru	japanese	y	y 'г'. G
+ru	japanese	yMMMMdhmsvvvv	d MMMM y 'г'. G, h:mm:ss a vvvv
+ru	japanese	yMv	MM.y G v
+ru	japanese	z	z
+ru	persian	GyMd	dd.MM.y G
+ru	roc	JJm	HH:mm
+ru	roc	jjm	HH:mm
+ru	roc	yMMMMd	d MMMM y 'г'. G
+sd	buddhist	GyMd	M/d/y GGGGG
+sd	buddhist	jjjj	h aaaa
+sd	chinese	jjm	h:mm a
+sd	chinese	yMMMMd	r(U) MMMM d
+sd	coptic	GGGGGyMd	M/d/y GGGGG
+sd	gregorian	Bh	h B
+sd	gregorian	Ez	ccc z
+sd	hebrew	hmszz	h:mm:ss a zz
+sd	islamic	EEEEE	ccccc
+sd	islamic	yQQQQ	G y QQQQ
+sd	persian	U	G y
+sd	roc	s	s
+sd_Arab	buddhist	GyMd	M/d/y GGGGG
+sd_Arab	chinese	jjm	h:mm a
+sd_Arab	chinese	yMMMMd	r(U) MMMM d
+sd_Arab	coptic	yMv	G y-MM v
+sd_Arab	dangi	GyMd	r MMM d
+sd_Arab	gregorian	Bh	h B
+sd_Arab	gregorian	yMdEEEE	y-MM-dd, EEEE
+sd_Arab	hebrew	jm	h:mm a
+sd_Arab	islamic	EEEEv	cccc v
+sd_Arab	islamic-civil	h	h a
+sd_Arab	japanese	hm	h:mm a
+sd_Arab	roc	hmsz	h:mm:ss a z
+si	buddhist	GyMd	G y/MM/dd
+si	chinese	Bhm	h:mm B
+si	chinese	jjm	HH:mm
+si	chinese	yMMMMd	r(U) MMMM d
+si	coptic	GG	GG
+si	coptic	yy	G yy
+si	gregorian	Bh	B h
+si	hebrew	BBBBBhm	BBBBB h:mm
+si	islamic	BBBB	BBBB
+si	islamic	ss	ss
+si	persian	EEEE	cccc
+si	persian	yM	G y/M
+sk	buddhist	GGG	GGG
+sk	buddhist	GyMd	G y-MM-dd
+sk	chinese	jjm	HH:mm
+sk	chinese	yMMMMd	r(U) MMMM d
+sk	chinese	yyMd	rr-MM-dd
+sk	dangi	yMEdz	r-MM-dd, E z
+sk	ethiopic	yMMMMd	d. MMMM y G
+sk	gregorian	Bh	h B
+sk	gregorian	yMMM	M/y
+sk	islamic	jjjjj	H
+sk	islamic-civil	yMd	d. M. y GGGGG
+sk	persian	Bh	h B
+sk	roc	EEEEEE	cccccc
+sl	buddhist	GyMd	d. M. y GGGGG
+sl	chinese	GGGG	GGGG
+sl	chinese	jjjj	HH
+sl	chinese	jjm	HH:mm
+sl	chinese	yMMMMd	r(U) MMMM d
+sl	coptic	GyMd	d. M. y GGGGG
+sl	gregorian	BBBBhm	h:mm BBBB
+sl	gregorian	Bh	h B
+sl	islamic	yyMd	d. M. yy G
+sl	japanese	hmm	h:mm a
+sl	persian	QQQ	QQQ
+so	buddhist	BBBBBhm	h:mm BBBBB
+so	buddhist	GyMd	M/d/y G
+so	chinese	U	r(U)
+so	chinese	jjm	h:mm a
+so	chinese	yMMMMd	r(U) MMMM d
+so	dangi	GGGGGyMd	r MMM d
+so	ethiopic	yyMd	M/d/yy G
+so	gregorian	Bh	h B
+so	gregorian	yMMMMM	MMMMM y
+so	indian	yMMMMEEEEd	EEEE, MMMM d, y
+so	islamic-civil	EEEE	cccc
+so	islamic-civil	ss	ss
+so	roc	EEEE	cccc
+so	roc	yQ	QQQ y
+sq	buddhist	GyMd	d.M.y GGGGG
+sq	buddhist	y	y G
+sq	chinese	jjm	h:mm a
+sq	chinese	yMMMMd	r(U) MMMM d
+sq	coptic	EEEEEE	cccccc
+sq	coptic	yMdEEEEEE	EEEEEE, d.M.y GGGGG
+sq	ethiopic	Bhm	h:mm B
+sq	gregorian	Bh	h B
+sq	hebrew	GGGyMd	d.M.y GGG
+sq	islamic	JJ	hh
+sq	islamic	yMdd	dd.M.y GGGGG
+sq	persian	GGGGyMd	d.M.y GGGG
+sq	persian	yMdHmsv	d.M.y GGGGG, HH:mm:ss, v
+sr	buddhist	GyMd	d.M.y. GGGGG
+sr	buddhist	jjjjj	HH
+sr	chinese	jjm	HH:mm
+sr	chinese	yMMMMd	r(U) MMMM d
+sr	coptic	jjjjm	HH:mm
+sr	dangi	yMMM	r MMM
+sr	ethiopic	yMdEEEEEE	EEEEEE, d.M.y. GGGGG
+sr	gregorian	Bh	h B
+sr	gregorian	jjjjjm	HH:mm
+sr	indian	GG	GG
+sr	indian	yQ	QQQ, y. G
+sr	islamic-civil	JJJm	HH:mm
+sr	japanese	zzz	zzz
+sr_Cyrl	buddhist	GyMd	d.M.y. GGGGG
+sr_Cyrl	buddhist	s	s
+sr_Cyrl	chinese	QQQ	QQQ
+sr_Cyrl	chinese	jjm	HH:mm
+sr_Cyrl	chinese	yMMMMd	r(U) MMMM d
+sr_Cyrl	dangi	GGGGGyMd	r MMM d
+sr_Cyrl	gregorian	Bh	h B
+sr_Cyrl	gregorian	GGGG	GGGG
+sr_Cyrl	gregorian	yMdEEEE	EEEE, d. M. y.
+sr_Cyrl	hebrew	M	L
+sr_Cyrl	indian	jm	HH:mm
+sr_Cyrl	islamic-civil	h	h a
+sr_Cyrl	persian	EEEEv	cccc v
+sr_Cyrl	roc	JJJJ	HH
+sr_Latn	buddhist	GyMd	d.M.y. GGGGG
+sr_Latn	chinese	Hms	HH:mm:ss
+sr_Latn	chinese	jjm	HH:mm
+sr_Latn	chinese	yMMMMd	r(U) MMMM d
+sr_Latn	dangi	JJJJ	HH
+sr_Latn	ethiopic	dd	dd
+sr_Latn	gregorian	Bh	h B
+sr_Latn	gregorian	E	E
+sr_Latn	indian	JJJJ	HH
+sr_Latn	japanese	zzz	zzz
+sr_Latn	roc	E	ccc
+sv	buddhist	GyMd	y-MM-dd GGGGG
+sv	buddhist	JJJ	HH
+sv	chinese	jjm	HH:mm
+sv	chinese	yMMMMd	r(U) MMMM d
+sv	dangi	GG	GG
+sv	dangi	yMdEEEEEE	EEEEEE r-MM-dd
+sv	ethiopic	MM	LL
+sv	gregorian	Bh	h B
+sv	gregorian	JJJJm	HH:mm
+sv	hebrew	GGyMd	y-MM-dd GG
+sv	hebrew	zzzz	zzzz
+sv	indian	hmsz	h:mm:ss a z
+sv	islamic	GGGGGyMd	y-MM-dd GGGGG
+sv	islamic-civil	jjjjjm	HH:mm
+sv	japanese	zzz	zzz
+sv	roc	Q	Q
+sw	buddhist	GyMd	d/M/y GGGGG
+sw	buddhist	hm	h:mm a
+sw	chinese	jjm	HH:mm
+sw	chinese	yMMMMd	r(U) MMMM d
+sw	coptic	z	z
+sw	ethiopic	QQQ	QQQ
+sw	gregorian	Bh	h B
+sw	hebrew	JJJJm	HH:mm
+sw	indian	U	y G
+sw	islamic	yMMMdv	d MMM y G v
+sw	islamic-civil	hmsz	h:mm:ss a z
+ta	buddhist	GyMd	d/M/y GGGGG
+ta	buddhist	dd	dd
+ta	chinese	JJJJ	hh
+ta	chinese	jjm	h:mm a
+ta	chinese	yMMMMd	r(U) MMMM d
+ta	coptic	yMMMMdv	d MMMM, y G v
+ta	dangi	zzzzz	zzzzz
+ta	gregorian	Bh	B h
+ta	gregorian	yMdE	E, d/M/y
+ta	indian	J	hh
+ta	japanese	d	d
+ta	persian	JJm	hh:mm
+ta	roc	yMdEEEEE	EEEEE, d/M/y G
+te	buddhist	GyMd	G y-MM-dd
+te	buddhist	yMMM	MMM y G
+te	chinese	d	d
+te	chinese	jjm	h:mm a
+te	chinese	yMMMMd	r(U) MMMM d
+te	gregorian	Bh	h B
+te	gregorian	yMMMMdhmsvvvv	d, MMMM y h:mm:ss a vvvv
+te	indian	Hms	HH:mm:ss
+te	islamic	Jm	hh:mm
+te	islamic-civil	GyMd	G y-MM-dd
+te	japanese	BBBB	BBBB
+te	japanese	jjjjjj	h aaaaa
+te	roc	Hm	HH:mm
+th	buddhist	GyMd	d/M/GGGGG y
+th	chinese	JJJm	HH:mm
+th	chinese	jjm	HH:mm
+th	chinese	yMMMMd	r(U) MMMM d
+th	coptic	B	B
+th	dangi	Hm	HH:mm
+th	ethiopic	jjjjjjm	HH:mm
+th	gregorian	Bh	h B
+th	gregorian	d	d
+th	hebrew	Q	Q
+th	indian	yyyyMd	d/M/y GGGGG
+th	islamic-civil	GGGG	GGGG
+th	japanese	GGGGGyMd	d/M/y GGGGG
+th	persian	zzzzz	zzzzz
+th	roc	yQ	QQQ G y
+tk	buddhist	GyMd	G dd.MM.y
+tk	buddhist	zzzzz	zzzzz
+tk	chinese	jjm	HH:mm
+tk	chinese	yMMMMd	r(U) MMMM d
+tk	coptic	JJJJm	HH:mm
+tk	dangi	JJJJJJ	HH
+tk	ethiopic	d	d
+tk	gregorian	Bh	h B
+tk	hebrew	GG	GG
+tk	hebrew	yQ	G y QQQ
+tk	indian	h	h a
+tk	indian	yQQQ	G y QQQ
+tk	islamic-civil	HHm	HH:mm
+tk	islamic-civil	y	y G
+tk	roc	yMMMM	MMMM y
+tr	buddhist	GyMd	G dd.MM.y
+tr	chinese	G	G
+tr	chinese	jjm	HH:mm
+tr	chinese	yMMMMd	r(U) MMMM d
+tr	gregorian	Bh	B h
+tr	gregorian	yMMMdv	d MMM y v
+tr	islamic	JJJJJJ	HH
+tr	islamic-civil	J	HH
+tr	japanese	HHm	HH:mm
+tr	persian	H	HH
+tr	persian	yMdEEEE	GGGGG dd.MM.y EEEE
+uk	buddhist	GyMd	dd.MM.y GGGGG
+uk	buddhist	jm	HH:mm
+uk	chinese	jjm	HH:mm
+uk	chinese	yMMMMd	r(U) MMMM d
+uk	chinese	yMdEEEEE	r-MM-dd, EEEEE
+uk	coptic	yMMM	LLL y 'р'. G
+uk	dangi	yMMMM	r(U) MMMM
+uk	gregorian	Bh	h B
+uk	gregorian	j	HH
+uk	indian	BBBBBhm	h:mm BBBBB
+uk	islamic	EEEEEE	cccccc
+uk	islamic	yMdHmsv	dd.MM.y G, HH:mm:ss v
+uk	japanese	jjjjjm	HH:mm
+uk	persian	QQQQ	QQQQ
+uk	roc	BBBBB	BBBBB
+uk	roc	zzzzz	zzzzz
+ur	buddhist	GyMd	d/M/y GGGGG
+ur	chinese	hmm	h:mm a
+ur	chinese	jjm	h:mm a
+ur	chinese	yMMMMd	r(U) MMMM d
+ur	ethiopic	J	hh
+ur	gregorian	Bh	h B
+ur	indian	EEEEv	cccc v
+ur	islamic	jjjjm	h:mm aaaa
+ur	japanese	GG	GG
+ur	japanese	yMdEEEEEE	EEEEEE، d/M/y G
+ur	persian	MMMMM	LLLLL
+ur	roc	GGGGG	GGGGG
+uz	buddhist	GyMd	dd.MM.y (G)
+uz	buddhist	hmszzzzz	h:mm:ss (a) zzzzz
+uz	chinese	hmm	h:mm a
+uz	chinese	jjm	HH:mm
+uz	chinese	yMMMMd	r(U) MMMM d
+uz	coptic	yMdEEEEE	EEEEE, dd.MM.y (GGGGG)
+uz	ethiopic	hmszzzz	h:mm:ss (a) zzzz
+uz	gregorian	Bh	B h
+uz	gregorian	Hm	HH:mm
+uz	hebrew	zzz	zzz
+uz	islamic	yMMMM	MMMM, y G
+uz	japanese	JJJJJJ	HH
+uz	japanese	yy	yy (G)
+uz	persian	y	y (G)
+uz_Latn	buddhist	GyMd	dd.MM.y (G)
+uz_Latn	chinese	BBBB	BBBB
+uz_Latn	chinese	jj	HH
+uz_Latn	chinese	jjm	HH:mm
+uz_Latn	chinese	yMMMMd	r(U) MMMM d
+uz_Latn	ethiopic	hmszzzz	h:mm:ss (a) zzzz
+uz_Latn	gregorian	Bh	B h
+uz_Latn	indian	yMMMdv	d-MMM, y (G) v
+uz_Latn	islamic	yyMd	dd.MM.yy (GGGGG)
+uz_Latn	japanese	hmm	h:mm (a)
+uz_Latn	persian	JJJJm	HH:mm
+uz_Latn	persian	jjjjjjm	HH:mm
+vi	buddhist	BBBBBhm	h:mm BBBBB
+vi	buddhist	E	ccc
+vi	buddhist	GGG	GGG
+vi	buddhist	GyMd	d/M/y GGGGG
+vi	buddhist	HH	HH 'giờ'
+vi	buddhist	JJJJJ	HH 'giờ'
+vi	buddhist	M	'tháng' L
+vi	buddhist	QQQQQ	QQQQQ
+vi	buddhist	hm	h:mm a
+vi	buddhist	hmszzzzz	h:mm:ss a zzzzz
+vi	buddhist	jjjjjm	HH:mm
+vi	buddhist	v	v
+vi	buddhist	yMMMMEEEEdvvvv	EEEE, d MMMM, y G vvvv
+vi	buddhist	yMdEEEEEE	EEEEEE, d/M/y GGGGG
+vi	buddhist	yyyy	y G
+vi	chinese	BBBB	BBBB
+vi	chinese	G	G
+vi	chinese	GGyMd	'ngày' d 'tháng' M 'năm' r
+vi	chinese	JJJ	HH 'giờ'
+vi	chinese	JJm	HH:mm
+vi	chinese	QQQ	QQQ
+vi	chinese	hh	hh a
+vi	chinese	hmszzz	h:mm:ss a zzz
+vi	chinese	jjjjjj	HH 'giờ'
+vi	chinese	jjm	HH:mm
+vi	chinese	s	s
+vi	chinese	yMMM	'tháng' M 'năm' r
+vi	chinese	yMMMMd	'ngày' d 'tháng' M 'năm' U r
+vi	chinese	yMdEEEE	EEEE, d/M/r
+vi	chinese	yy	U rr
+vi	chinese	zzzzz	zzzzz
+vi	coptic	Bh	h 'giờ' B
+vi	coptic	MMM	LLL
+vi	dangi	hh	hh a
+vi	ethiopic	GGGGyMd	d/M/y GGGG
+vi	ethiopic	GyMd	d/M/y GGGGG
+vi	ethiopic	yM	M/y GGGGG
+vi	gregorian	Bh	h 'giờ' B
+vi	gregorian	EEEEv	cccc v
+vi	gregorian	GGGGyMd	d/M/y GGGG
+vi	gregorian	J	HH 'giờ'
+vi	gregorian	JJJJm	H:mm
+vi	gregorian	Q	Q
+vi	gregorian	dd	dd
+vi	gregorian	hmsz	h:mm:ss a z
+vi	gregorian	jjjj	HH 'giờ'
+vi	gregorian	m	m
+vi	gregorian	yMEdz	E, d/M/y z
+vi	gregorian	yMMMdv	d MMM, y v
+vi	gregorian	yQQQ	QQQ y
+vi	gregorian	zzz	zzz
+vi	hebrew	jjm	HH:mm
+vi	hebrew	yMMMMd	d MMMM, y G
+vi	indian	Bh	h 'giờ' B
+vi	indian	JJ	HH 'giờ'
+vi	indian	yMdEEEE	EEEE, d/M/y GGGGG
+vi	islamic-civil	GyMd	d/M/y GGGGG
+vi	islamic-civil	jjjjm	HH:mm
+vi	japanese	Bhh	hh 'giờ' B
+vi	japanese	EEEEE	ccccc
+vi	japanese	GGGGG	GGGGG
+vi	japanese	Hm	HH:mm
+vi	japanese	JJJJJJm	HH:mm
+vi	japanese	MMM	LLL
+vi	japanese	hms	h:mm:ss a
+vi	japanese	jj	HH 'giờ'
+vi	japanese	jjjm	HH:mm
+vi	japanese	y	y G
+vi	japanese	yMMMMdhmsvvvv	h:mm:ss a vvvv d MMMM, y G
+vi	japanese	yMv	M/y GGGGG v
+vi	japanese	z	z
+vi	persian	GyMd	d/M/y GGGGG
+vi	roc	Jm	HH:mm
+vi	roc	jjm	HH:mm
+vi	roc	yMMMMd	d MMMM, y G
+yo	buddhist	GyMd	d/M/y GGGGG
+yo	buddhist	yQQQQ	QQQQ y
+yo	chinese	jjm	HH:mm
+yo	chinese	yMMMMd	r(U) MMMM d
+yo	coptic	dd	dd
+yo	dangi	M	L
+yo	gregorian	Bh	h B
+yo	gregorian	v	v
+yo	islamic	mm	mm
+yo	islamic-civil	yMMMdv	d MMM y G v
+yo	japanese	jjjjjjm	HH:mm
+yo	persian	yMd	d/M/y G
+yo	roc	zzz	zzz
+yue	buddhist	GyMd	G d/M/y
+yue	chinese	d	d日
+yue	chinese	jjm	h:mm a
+yue	chinese	yMMMMd	r(U) MMMM d
+yue	gregorian	Bh	Bh點
+yue	gregorian	Bhm	Bh:mm
+yue	hebrew	yMMMdv	G y年M月d日 (v)
+yue	islamic	E	ccc
+yue	islamic-civil	hmss	ah:mm:ss
+yue	japanese	yMMM	Gy年M月
+yue	persian	yMMMM	G y年M月
+yue_Hans	buddhist	GGG	GGG
+yue_Hans	buddhist	GyMd	G d/M/y
+yue_Hans	chinese	jjm	HH:mm
+yue_Hans	chinese	yMMMMd	r(U) MMMM d
+yue_Hans	coptic	J	H点
+yue_Hans	ethiopic	M	M月
+yue_Hans	gregorian	Bh	Bh点
+yue_Hans	gregorian	JJJJ	H点
+yue_Hans	hebrew	jjjjjjm	H:mm
+yue_Hans	islamic	hmszzzz	ah:mm:ss zzzz
+yue_Hans	islamic-civil	JJJJJJ	H点
+yue_Hans	japanese	hm	ah:mm
+yue_Hans	roc	h	ah点
+yue_Hant	buddhist	GyMd	G d/M/y
+yue_Hant	buddhist	d	d日
+yue_Hant	chinese	JJ	hh
+yue_Hant	chinese	jjm	h:mm a
+yue_Hant	chinese	yMMMMd	r(U) MMMM d
+yue_Hant	coptic	BBBBBhm	BBBBBh:mm
+yue_Hant	dangi	JJJ	hh
+yue_Hant	ethiopic	v	v
+yue_Hant	gregorian	Bh	Bh點
+yue_Hant	hebrew	zzz	zzz
+yue_Hant	islamic	jjjjjjm	aaaaah:mm
+yue_Hant	japanese	JJJJJJ	h點
+yue_Hant	persian	JJm	h:mm
+yue_Hant	roc	GGGGG	GGGGG
+zh	buddhist	GyMd	Gy-M-d
+zh	buddhist	JJJJJm	HH:mm
+zh	buddhist	yQQQQ	Gy年QQQQ
+zh	chinese	jjm	HH:mm
+zh	chinese	yMMMMd	rU年MMMMd
+zh	dangi	Jm	HH:mm
+zh	ethiopic	Hm	HH:mm
+zh	gregorian	Bh	Bh时
+zh	islamic	GG	GG
+zh	islamic	yy	Gyy年
+zh	islamic-civil	zzzzz	zzzzz
+zh	persian	yMdHmsv	G y/M/d v HH:mm:ss
+zh_Hans	buddhist	GyMd	Gy-M-d
+zh_Hans	chinese	j	HH
+zh_Hans	chinese	jjm	HH:mm
+zh_Hans	chinese	yMMMMd	rU年MMMMd
+zh_Hans	coptic	QQQ	QQQ
+zh_Hans	dangi	jj	HH
+zh_Hans	ethiopic	yMMM	Gy年M月
+zh_Hans	gregorian	Bh	Bh时
+zh_Hans	gregorian	m	m
+zh_Hans	hebrew	yMdHmsv	G y/M/d v HH:mm:ss
+zh_Hans	indian	yM	G y/M
+zh_Hans	roc	JJJm	HH:mm
+zh_Hant	buddhist	GyMd	Gy/M/d
+zh_Hant	chinese	jjm	Bh:mm
+zh_Hant	chinese	yMMMMd	r(U)MMMMd日
+zh_Hant	coptic	z	z
+zh_Hant	ethiopic	EEEEE	ccccc
+zh_Hant	ethiopic	yMMMMEEEEd	G y年M月d日 EEEE
+zh_Hant	gregorian	Bh	Bh時
+zh_Hant	gregorian	hh	Bhh時
+zh_Hant	hebrew	HHm	HH:mm
+zh_Hant	indian	EEEEE	ccccc
+zh_Hant	indian	jjjjjjm	BBBBBh:mm
+zh_Hant	islamic	jjjjj	BBBBBh時
+zh_Hant	islamic-civil	hh	Bhh時
+zh_Hant	japanese	yMdEEEEE	Gy/M/d（EEEEE）
+zh_Hant	roc	zz	zz
+zh_Hant_TW	buddhist	BBBBBhm	BBBBBh:mm
+zh_Hant_TW	buddhist	E	ccc
+zh_Hant_TW	buddhist	GGG	GGG
+zh_Hant_TW	buddhist	GyMd	Gy/M/d
+zh_Hant_TW	buddhist	HH	HH時
+zh_Hant_TW	buddhist	JJJJJ	h時
+zh_Hant_TW	buddhist	M	M月
+zh_Hant_TW	buddhist	QQQQQ	QQQQQ
+zh_Hant_TW	buddhist	hm	Bh:mm
+zh_Hant_TW	buddhist	hmszzzzz	Bh:mm:ss zzzzz
+zh_Hant_TW	buddhist	jjjjjm	BBBBBh:mm
+zh_Hant_TW	buddhist	v	v
+zh_Hant_TW	buddhist	yMMMMEEEEdvvvv	vvvv Gy年M月d日EEEE
+zh_Hant_TW	buddhist	yMdEEEEEE	Gy/M/d（EEEEEE）
+zh_Hant_TW	buddhist	yyyy	Gy年
+zh_Hant_TW	chinese	BBBB	BBBB
+zh_Hant_TW	chinese	G	G
+zh_Hant_TW	chinese	GGyMd	r年MMMd
+zh_Hant_TW	chinese	JJJ	hh時
+zh_Hant_TW	chinese	JJm	hh:mm
+zh_Hant_TW	chinese	QQQ	QQQ
+zh_Hant_TW	chinese	hh	Bhh時
+zh_Hant_TW	chinese	hmszzz	Bh:mm:ss zzz
+zh_Hant_TW	chinese	jjjjjj	BBBBBh時
+zh_Hant_TW	chinese	jjm	Bh:mm
+zh_Hant_TW	chinese	s	s
+zh_Hant_TW	chinese	yMMM	rU年MMM
+zh_Hant_TW	chinese	yMMMMd	r(U)MMMMd日
+zh_Hant_TW	chinese	yMdEEEE	rU年MMMd，EEEE
+zh_Hant_TW	chinese	yy	rrU年
+zh_Hant_TW	chinese	zzzzz	zzzzz
+zh_Hant_TW	coptic	Bh	Bh時
+zh_Hant_TW	ethiopic	GyMd	G y/M/d
+zh_Hant_TW	gregorian	Bh	Bh時
+zh_Hant_TW	gregorian	EEEEv	v cccc
+zh_Hant_TW	gregorian	GGGGyMd	GGGG y/M/d
+zh_Hant_TW	gregorian	J	h時
+zh_Hant_TW	gregorian	JJJJm	hh:mm
+zh_Hant_TW	gregorian	Q	Q
+zh_Hant_TW	gregorian	dd	dd日
+zh_Hant_TW	gregorian	hmsz	Bh:mm:ss [z]
+zh_Hant_TW	gregorian	jjjj	BBBBh時
+zh_Hant_TW	gregorian	m	m
+zh_Hant_TW	gregorian	yMEdz	z y/M/d（E）
+zh_Hant_TW	gregorian	yMMMdv	v y年M月d日
+zh_Hant_TW	gregorian	yQQQ	y年QQQ
+zh_Hant_TW	gregorian	zzz	zzz
+zh_Hant_TW	hebrew	jjm	Bh:mm
+zh_Hant_TW	hebrew	yMMMMd	G y年M月d日
+zh_Hant_TW	indian	Bh	Bh時
+zh_Hant_TW	islamic-civil	GyMd	GGGGG y/M/d
+zh_Hant_TW	japanese	Bhh	Bhh時
+zh_Hant_TW	japanese	EEEEE	ccccc
+zh_Hant_TW	japanese	GGGGG	GGGGG
+zh_Hant_TW	japanese	Hm	HH:mm
+zh_Hant_TW	japanese	JJJJJJm	hh:mm
+zh_Hant_TW	japanese	MMM	LLL
+zh_Hant_TW	japanese	hms	Bh:mm:ss
+zh_Hant_TW	japanese	jj	Bh時
+zh_Hant_TW	japanese	jjjm	BBBBh:mm
+zh_Hant_TW	japanese	y	Gy年
+zh_Hant_TW	japanese	yMMMMdhmsvvvv	Gy年M月d日 Bh:mm:ss vvvv
+zh_Hant_TW	japanese	yMv	v Gy/M
+zh_Hant_TW	japanese	z	z
+zh_Hant_TW	persian	GyMd	G y/M/d
+zh_Hant_TW	roc	jjm	Bh:mm
+zh_Hant_TW	roc	yMMMMd	Gy年M月d日
+zu	buddhist	GyMd	G y-MM-dd
+zu	chinese	EEEEv	cccc v
+zu	chinese	jjm	HH:mm
+zu	chinese	yMMMMd	r(U) MMMM d
+zu	coptic	M	L
+zu	dangi	QQ	QQ
+zu	dangi	yQ	r(U) QQQ
+zu	ethiopic	jjjjjj	HH
+zu	gregorian	Bh	h B
+zu	hebrew	zz	zz
+zu	indian	ss	ss
+zu	islamic	yMMMMdhmsvvvv	MMMM d, y h:mm:ss a vvvv
+zu	japanese	hmszz	h:mm:ss a zz
